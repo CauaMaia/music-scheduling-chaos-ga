@@ -1,0 +1,5 @@
+RELATORIO - GA
+======================================================================
+Best Fitness: 13.0322
+Execution Time: 229.22 seconds
+Iterations: 100

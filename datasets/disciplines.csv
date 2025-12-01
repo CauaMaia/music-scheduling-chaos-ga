@@ -1,0 +1,28 @@
+discipline_id,name,type,duration,weekly_frequency
+D01,Teoria Musical Basica,teoria,2,1
+D02,Teoria Musical Avancada,teoria,2,1
+D03,Historia da Musica I,teoria,2,1
+D04,Historia da Musica II,teoria,2,1
+D05,Acustica,teoria,2,2
+D06,Percepcao Musical,apreciacao,3,1
+D07,Harmonia I,apreciacao,3,2
+D08,Harmonia II,apreciacao,2,2
+D09,Contraponto,apreciacao,2,1
+D10,Analise Musical,teoria,2,1
+D11,Piano I,pratica,2,1
+D12,Piano II,pratica,3,1
+D13,Piano III,pratica,3,1
+D14,Violino I,pratica,3,1
+D15,Violino II,pratica,2,2
+D16,Violao,pratica,2,2
+D17,Guitarra,pratica,3,1
+D18,Canto I,pratica,3,2
+D19,Canto II,pratica,3,1
+D20,Tecnica Vocal,apreciacao,2,1
+D21,Regencia,apreciacao,2,2
+D22,Composicao I,apreciacao,2,2
+D23,Composicao II,apreciacao,2,1
+D24,Arranjo Musical,apreciacao,3,1
+D25,Producao Musical,apreciacao,3,1
+D26,Musica de Camara,apreciacao,3,1
+D27,Pratica de Conjunto,apreciacao,3,2

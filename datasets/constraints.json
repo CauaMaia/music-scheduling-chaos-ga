@@ -1,0 +1,43 @@
+{
+    "hard_constraints": {
+        "R1": {
+            "description": "Uma turma nao pode ter dois cursos ao mesmo tempo",
+            "penalty": "infinite"
+        },
+        "R2": {
+            "description": "Um professor nao pode dar duas aulas ao mesmo tempo",
+            "penalty": "infinite"
+        },
+        "R3": {
+            "description": "Uma sala nao pode ter dois cursos ao mesmo tempo",
+            "penalty": "infinite"
+        }
+    },
+    "soft_constraints": {
+        "f1_time_interval": {
+            "description": "Intervalo entre aulas do mesmo curso",
+            "weight": 0.7,
+            "coefficients": {
+                "same_day": 0.0,
+                "one_day_gap": 0.3,
+                "two_day_gap": 0.6,
+                "three_plus_gap": 0.9
+            }
+        },
+        "f2_course_distribution": {
+            "description": "Distribuicao uniforme de cursos",
+            "weight": 0.9
+        },
+        "f3_teacher_satisfaction": {
+            "description": "Satisfacao de horarios dos professores",
+            "weight": 0.0
+        }
+    },
+    "algorithm_parameters": {
+        "population_size": 100,
+        "crossover_probability": 0.06,
+        "mutation_probability": 0.02,
+        "max_iterations": 300,
+        "chaos_parameter_mu": 4
+    }
+}

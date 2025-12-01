@@ -1,0 +1,19 @@
+class_id,year,shift,section,num_students,name
+C01,1,Manha,A,27,1o Ano - Manha - Turma A
+C02,1,Manha,B,43,1o Ano - Manha - Turma B
+C03,1,Tarde,A,37,1o Ano - Tarde - Turma A
+C04,1,Tarde,B,37,1o Ano - Tarde - Turma B
+C05,1,Noite,A,28,1o Ano - Noite - Turma A
+C06,2,Manha,A,43,2o Ano - Manha - Turma A
+C07,2,Manha,B,38,2o Ano - Manha - Turma B
+C08,2,Tarde,A,33,2o Ano - Tarde - Turma A
+C09,2,Tarde,B,38,2o Ano - Tarde - Turma B
+C10,2,Noite,A,32,2o Ano - Noite - Turma A
+C11,3,Manha,A,31,3o Ano - Manha - Turma A
+C12,3,Tarde,A,27,3o Ano - Tarde - Turma A
+C13,3,Tarde,B,24,3o Ano - Tarde - Turma B
+C14,3,Noite,A,36,3o Ano - Noite - Turma A
+C15,4,Manha,A,35,4o Ano - Manha - Turma A
+C16,4,Tarde,A,22,4o Ano - Tarde - Turma A
+C17,4,Tarde,B,44,4o Ano - Tarde - Turma B
+C18,4,Noite,A,21,4o Ano - Noite - Turma A

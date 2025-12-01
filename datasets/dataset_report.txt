@@ -1,0 +1,64 @@
+======================================================================
+RELATORIO DO DATASET DE AGENDAMENTO DE CURSOS DE MUSICA
+======================================================================
+Data de geracao: 2025-12-01 09:08:56
+Baseado em: Shu Li (2025) - Systems and Soft Computing
+
+RESUMO GERAL
+----------------------------------------------------------------------
+Total de professores:  15
+Total de disciplinas:  27
+Total de salas:        32
+Total de turmas:       18
+Total de time slots:   25
+Total de cursos:       608
+
+DISCIPLINAS POR TIPO
+----------------------------------------------------------------------
+Apreciacao     : 12
+Pratica        : 9
+Teoria         : 6
+
+SALAS POR TIPO
+----------------------------------------------------------------------
+Large          : 11
+Regular        : 10
+Multimedia     : 7
+Instrument     : 2
+Rehearsal      : 2
+
+TURMAS POR ANO
+----------------------------------------------------------------------
+1o ano:          5
+2o ano:          5
+3o ano:          4
+4o ano:          4
+
+ESTATISTICAS DE CURSOS
+----------------------------------------------------------------------
+Media de alunos por curso: 33.4
+Minimo de alunos:          21
+Maximo de alunos:          44
+Frequencia semanal media:  1.33
+
+RESTRICOES CONFIGURADAS
+----------------------------------------------------------------------
+Hard Constraints:
+  R1: Turma nao pode ter 2 cursos simultaneos
+  R2: Professor nao pode dar 2 aulas simultaneas
+  R3: Sala nao pode ter 2 cursos simultaneos
+
+Soft Constraints:
+  f1: Intervalo entre aulas (peso 0.7)
+  f2: Distribuicao uniforme (peso 0.9)
+  f3: Satisfacao professores (peso 0.0)
+
+PARAMETROS DO ALGORITMO
+----------------------------------------------------------------------
+Tamanho da populacao:      100
+Probabilidade de crossover: 0.06
+Probabilidade de mutacao:   0.02
+Iteracoes maximas:          300
+Parametro caotico (mu):     4
+
+======================================================================

@@ -1,0 +1,16 @@
+teacher_id,name,disciplines,max_hours_per_week
+T01,Prof. Silva,Teoria Musical Basica;Teoria Musical Avancada;Percepcao Musical,25
+T02,Prof. Santos,Piano I;Piano II;Piano III,16
+T03,Prof. Costa,Violino I;Violino II;Musica de Camara,15
+T04,Prof. Oliveira,Historia da Musica I;Historia da Musica II,19
+T05,Prof. Ferreira,Harmonia I;Harmonia II;Contraponto,18
+T06,Prof. Rodrigues,Canto I;Canto II;Tecnica Vocal,18
+T07,Prof. Almeida,Violao;Guitarra,17
+T08,Prof. Nascimento,Composicao I;Composicao II;Arranjo Musical,16
+T09,Prof. Lima,Acustica;Producao Musical,25
+T10,Prof. Araujo,Regencia;Pratica de Conjunto,23
+T11,Prof. Fernandes,Analise Musical;Harmonia I,16
+T12,Prof. Carvalho,Piano I;Musica de Camara,24
+T13,Prof. Ribeiro,Canto I;Tecnica Vocal,21
+T14,Prof. Martins,Composicao I;Arranjo Musical,15
+T15,Prof. Pereira,Violino I;Pratica de Conjunto,15

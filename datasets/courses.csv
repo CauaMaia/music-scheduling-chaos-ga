@@ -1,0 +1,609 @@
+course_id,discipline_id,discipline_name,teacher_id,class_id,num_students,duration,weekly_frequency,type
+COURSE0001,D09,Contraponto,T05,C02,43,2,1,apreciacao
+COURSE0002,D23,Composicao II,T08,C03,37,2,1,apreciacao
+COURSE0003,D19,Canto II,T06,C14,36,3,1,pratica
+COURSE0004,D24,Arranjo Musical,T08,C15,35,3,1,apreciacao
+COURSE0005,D24,Arranjo Musical,T14,C13,24,3,1,apreciacao
+COURSE0006,D18,Canto I,T06,C11,31,3,2,pratica
+COURSE0007,D23,Composicao II,T08,C01,27,2,1,apreciacao
+COURSE0008,D15,Violino II,T03,C09,38,2,2,pratica
+COURSE0009,D26,Musica de Camara,T12,C14,36,3,1,apreciacao
+COURSE0010,D10,Analise Musical,T11,C09,38,2,1,teoria
+COURSE0011,D19,Canto II,T06,C10,32,3,1,pratica
+COURSE0012,D18,Canto I,T13,C09,38,3,2,pratica
+COURSE0013,D18,Canto I,T13,C16,22,3,2,pratica
+COURSE0014,D10,Analise Musical,T11,C11,31,2,1,teoria
+COURSE0015,D20,Tecnica Vocal,T06,C12,27,2,1,apreciacao
+COURSE0016,D08,Harmonia II,T05,C18,21,2,2,apreciacao
+COURSE0017,D20,Tecnica Vocal,T06,C03,37,2,1,apreciacao
+COURSE0018,D08,Harmonia II,T05,C13,24,2,2,apreciacao
+COURSE0019,D25,Producao Musical,T09,C13,24,3,1,apreciacao
+COURSE0020,D16,Violao,T07,C17,44,2,2,pratica
+COURSE0021,D13,Piano III,T02,C15,35,3,1,pratica
+COURSE0022,D04,Historia da Musica II,T04,C16,22,2,1,teoria
+COURSE0023,D26,Musica de Camara,T12,C05,28,3,1,apreciacao
+COURSE0024,D14,Violino I,T03,C16,22,3,1,pratica
+COURSE0025,D20,Tecnica Vocal,T13,C17,44,2,1,apreciacao
+COURSE0026,D11,Piano I,T12,C16,22,2,1,pratica
+COURSE0027,D19,Canto II,T06,C05,28,3,1,pratica
+COURSE0028,D27,Pratica de Conjunto,T10,C11,31,3,2,apreciacao
+COURSE0029,D03,Historia da Musica I,T04,C09,38,2,1,teoria
+COURSE0030,D11,Piano I,T12,C02,43,2,1,pratica
+COURSE0031,D27,Pratica de Conjunto,T15,C09,38,3,2,apreciacao
+COURSE0032,D25,Producao Musical,T09,C03,37,3,1,apreciacao
+COURSE0033,D03,Historia da Musica I,T04,C09,38,2,1,teoria
+COURSE0034,D10,Analise Musical,T11,C16,22,2,1,teoria
+COURSE0035,D13,Piano III,T02,C04,37,3,1,pratica
+COURSE0036,D15,Violino II,T03,C04,37,2,2,pratica
+COURSE0037,D11,Piano I,T02,C18,21,2,1,pratica
+COURSE0038,D21,Regencia,T10,C07,38,2,2,apreciacao
+COURSE0039,D08,Harmonia II,T05,C03,37,2,2,apreciacao
+COURSE0040,D17,Guitarra,T07,C06,43,3,1,pratica
+COURSE0041,D01,Teoria Musical Basica,T01,C11,31,2,1,teoria
+COURSE0042,D16,Violao,T07,C02,43,2,2,pratica
+COURSE0043,D27,Pratica de Conjunto,T10,C08,33,3,2,apreciacao
+COURSE0044,D07,Harmonia I,T05,C18,21,3,2,apreciacao
+COURSE0045,D05,Acustica,T09,C08,33,2,2,teoria
+COURSE0046,D16,Violao,T07,C15,35,2,2,pratica
+COURSE0047,D27,Pratica de Conjunto,T10,C12,27,3,2,apreciacao
+COURSE0048,D26,Musica de Camara,T12,C11,31,3,1,apreciacao
+COURSE0049,D08,Harmonia II,T05,C08,33,2,2,apreciacao
+COURSE0050,D04,Historia da Musica II,T04,C05,28,2,1,teoria
+COURSE0051,D08,Harmonia II,T05,C10,32,2,2,apreciacao
+COURSE0052,D04,Historia da Musica II,T04,C01,27,2,1,teoria
+COURSE0053,D19,Canto II,T06,C07,38,3,1,pratica
+COURSE0054,D03,Historia da Musica I,T04,C14,36,2,1,teoria
+COURSE0055,D09,Contraponto,T05,C06,43,2,1,apreciacao
+COURSE0056,D02,Teoria Musical Avancada,T01,C01,27,2,1,teoria
+COURSE0057,D26,Musica de Camara,T12,C11,31,3,1,apreciacao
+COURSE0058,D07,Harmonia I,T11,C09,38,3,2,apreciacao
+COURSE0059,D25,Producao Musical,T09,C10,32,3,1,apreciacao
+COURSE0060,D19,Canto II,T06,C06,43,3,1,pratica
+COURSE0061,D22,Composicao I,T08,C03,37,2,2,apreciacao
+COURSE0062,D14,Violino I,T15,C04,37,3,1,pratica
+COURSE0063,D10,Analise Musical,T11,C01,27,2,1,teoria
+COURSE0064,D21,Regencia,T10,C16,22,2,2,apreciacao
+COURSE0065,D27,Pratica de Conjunto,T15,C16,22,3,2,apreciacao
+COURSE0066,D24,Arranjo Musical,T14,C14,36,3,1,apreciacao
+COURSE0067,D18,Canto I,T06,C01,27,3,2,pratica
+COURSE0068,D09,Contraponto,T05,C16,22,2,1,apreciacao
+COURSE0069,D23,Composicao II,T08,C09,38,2,1,apreciacao
+COURSE0070,D16,Violao,T07,C18,21,2,2,pratica
+COURSE0071,D03,Historia da Musica I,T04,C02,43,2,1,teoria
+COURSE0072,D08,Harmonia II,T05,C09,38,2,2,apreciacao
+COURSE0073,D05,Acustica,T09,C14,36,2,2,teoria
+COURSE0074,D11,Piano I,T02,C07,38,2,1,pratica
+COURSE0075,D19,Canto II,T06,C01,27,3,1,pratica
+COURSE0076,D18,Canto I,T13,C13,24,3,2,pratica
+COURSE0077,D24,Arranjo Musical,T08,C04,37,3,1,apreciacao
+COURSE0078,D10,Analise Musical,T11,C10,32,2,1,teoria
+COURSE0079,D10,Analise Musical,T11,C02,43,2,1,teoria
+COURSE0080,D11,Piano I,T12,C18,21,2,1,pratica
+COURSE0081,D06,Percepcao Musical,T01,C02,43,3,1,apreciacao
+COURSE0082,D11,Piano I,T02,C05,28,2,1,pratica
+COURSE0083,D22,Composicao I,T08,C15,35,2,2,apreciacao
+COURSE0084,D14,Violino I,T15,C03,37,3,1,pratica
+COURSE0085,D09,Contraponto,T05,C03,37,2,1,apreciacao
+COURSE0086,D06,Percepcao Musical,T01,C15,35,3,1,apreciacao
+COURSE0087,D18,Canto I,T06,C12,27,3,2,pratica
+COURSE0088,D17,Guitarra,T07,C07,38,3,1,pratica
+COURSE0089,D06,Percepcao Musical,T01,C09,38,3,1,apreciacao
+COURSE0090,D04,Historia da Musica II,T04,C17,44,2,1,teoria
+COURSE0091,D03,Historia da Musica I,T04,C10,32,2,1,teoria
+COURSE0092,D20,Tecnica Vocal,T13,C08,33,2,1,apreciacao
+COURSE0093,D12,Piano II,T02,C18,21,3,1,pratica
+COURSE0094,D11,Piano I,T02,C07,38,2,1,pratica
+COURSE0095,D06,Percepcao Musical,T01,C06,43,3,1,apreciacao
+COURSE0096,D02,Teoria Musical Avancada,T01,C07,38,2,1,teoria
+COURSE0097,D09,Contraponto,T05,C13,24,2,1,apreciacao
+COURSE0098,D13,Piano III,T02,C07,38,3,1,pratica
+COURSE0099,D08,Harmonia II,T05,C06,43,2,2,apreciacao
+COURSE0100,D27,Pratica de Conjunto,T15,C02,43,3,2,apreciacao
+COURSE0101,D22,Composicao I,T14,C11,31,2,2,apreciacao
+COURSE0102,D24,Arranjo Musical,T14,C18,21,3,1,apreciacao
+COURSE0103,D05,Acustica,T09,C06,43,2,2,teoria
+COURSE0104,D20,Tecnica Vocal,T13,C11,31,2,1,apreciacao
+COURSE0105,D27,Pratica de Conjunto,T15,C15,35,3,2,apreciacao
+COURSE0106,D11,Piano I,T02,C08,33,2,1,pratica
+COURSE0107,D05,Acustica,T09,C07,38,2,2,teoria
+COURSE0108,D12,Piano II,T02,C09,38,3,1,pratica
+COURSE0109,D17,Guitarra,T07,C01,27,3,1,pratica
+COURSE0110,D19,Canto II,T06,C10,32,3,1,pratica
+COURSE0111,D15,Violino II,T03,C11,31,2,2,pratica
+COURSE0112,D27,Pratica de Conjunto,T15,C17,44,3,2,apreciacao
+COURSE0113,D04,Historia da Musica II,T04,C04,37,2,1,teoria
+COURSE0114,D17,Guitarra,T07,C07,38,3,1,pratica
+COURSE0115,D27,Pratica de Conjunto,T15,C04,37,3,2,apreciacao
+COURSE0116,D26,Musica de Camara,T03,C10,32,3,1,apreciacao
+COURSE0117,D02,Teoria Musical Avancada,T01,C04,37,2,1,teoria
+COURSE0118,D02,Teoria Musical Avancada,T01,C13,24,2,1,teoria
+COURSE0119,D23,Composicao II,T08,C09,38,2,1,apreciacao
+COURSE0120,D14,Violino I,T03,C13,24,3,1,pratica
+COURSE0121,D06,Percepcao Musical,T01,C18,21,3,1,apreciacao
+COURSE0122,D19,Canto II,T06,C15,35,3,1,pratica
+COURSE0123,D21,Regencia,T10,C06,43,2,2,apreciacao
+COURSE0124,D13,Piano III,T02,C10,32,3,1,pratica
+COURSE0125,D18,Canto I,T06,C16,22,3,2,pratica
+COURSE0126,D03,Historia da Musica I,T04,C17,44,2,1,teoria
+COURSE0127,D05,Acustica,T09,C04,37,2,2,teoria
+COURSE0128,D14,Violino I,T15,C18,21,3,1,pratica
+COURSE0129,D15,Violino II,T03,C17,44,2,2,pratica
+COURSE0130,D24,Arranjo Musical,T14,C17,44,3,1,apreciacao
+COURSE0131,D02,Teoria Musical Avancada,T01,C13,24,2,1,teoria
+COURSE0132,D13,Piano III,T02,C02,43,3,1,pratica
+COURSE0133,D13,Piano III,T02,C14,36,3,1,pratica
+COURSE0134,D11,Piano I,T12,C01,27,2,1,pratica
+COURSE0135,D27,Pratica de Conjunto,T15,C11,31,3,2,apreciacao
+COURSE0136,D16,Violao,T07,C07,38,2,2,pratica
+COURSE0137,D20,Tecnica Vocal,T13,C03,37,2,1,apreciacao
+COURSE0138,D08,Harmonia II,T05,C01,27,2,2,apreciacao
+COURSE0139,D01,Teoria Musical Basica,T01,C11,31,2,1,teoria
+COURSE0140,D09,Contraponto,T05,C01,27,2,1,apreciacao
+COURSE0141,D03,Historia da Musica I,T04,C05,28,2,1,teoria
+COURSE0142,D01,Teoria Musical Basica,T01,C10,32,2,1,teoria
+COURSE0143,D25,Producao Musical,T09,C02,43,3,1,apreciacao
+COURSE0144,D24,Arranjo Musical,T08,C07,38,3,1,apreciacao
+COURSE0145,D01,Teoria Musical Basica,T01,C01,27,2,1,teoria
+COURSE0146,D12,Piano II,T02,C02,43,3,1,pratica
+COURSE0147,D05,Acustica,T09,C15,35,2,2,teoria
+COURSE0148,D05,Acustica,T09,C13,24,2,2,teoria
+COURSE0149,D26,Musica de Camara,T03,C17,44,3,1,apreciacao
+COURSE0150,D26,Musica de Camara,T03,C04,37,3,1,apreciacao
+COURSE0151,D18,Canto I,T13,C04,37,3,2,pratica
+COURSE0152,D22,Composicao I,T14,C18,21,2,2,apreciacao
+COURSE0153,D01,Teoria Musical Basica,T01,C14,36,2,1,teoria
+COURSE0154,D20,Tecnica Vocal,T13,C04,37,2,1,apreciacao
+COURSE0155,D16,Violao,T07,C03,37,2,2,pratica
+COURSE0156,D26,Musica de Camara,T03,C06,43,3,1,apreciacao
+COURSE0157,D07,Harmonia I,T11,C02,43,3,2,apreciacao
+COURSE0158,D11,Piano I,T02,C03,37,2,1,pratica
+COURSE0159,D14,Violino I,T03,C05,28,3,1,pratica
+COURSE0160,D20,Tecnica Vocal,T13,C01,27,2,1,apreciacao
+COURSE0161,D12,Piano II,T02,C02,43,3,1,pratica
+COURSE0162,D16,Violao,T07,C10,32,2,2,pratica
+COURSE0163,D08,Harmonia II,T05,C07,38,2,2,apreciacao
+COURSE0164,D10,Analise Musical,T11,C09,38,2,1,teoria
+COURSE0165,D15,Violino II,T03,C05,28,2,2,pratica
+COURSE0166,D26,Musica de Camara,T03,C10,32,3,1,apreciacao
+COURSE0167,D18,Canto I,T13,C07,38,3,2,pratica
+COURSE0168,D17,Guitarra,T07,C05,28,3,1,pratica
+COURSE0169,D06,Percepcao Musical,T01,C02,43,3,1,apreciacao
+COURSE0170,D13,Piano III,T02,C16,22,3,1,pratica
+COURSE0171,D26,Musica de Camara,T12,C10,32,3,1,apreciacao
+COURSE0172,D17,Guitarra,T07,C14,36,3,1,pratica
+COURSE0173,D10,Analise Musical,T11,C06,43,2,1,teoria
+COURSE0174,D04,Historia da Musica II,T04,C12,27,2,1,teoria
+COURSE0175,D01,Teoria Musical Basica,T01,C05,28,2,1,teoria
+COURSE0176,D23,Composicao II,T08,C12,27,2,1,apreciacao
+COURSE0177,D27,Pratica de Conjunto,T10,C06,43,3,2,apreciacao
+COURSE0178,D17,Guitarra,T07,C12,27,3,1,pratica
+COURSE0179,D03,Historia da Musica I,T04,C14,36,2,1,teoria
+COURSE0180,D20,Tecnica Vocal,T13,C17,44,2,1,apreciacao
+COURSE0181,D06,Percepcao Musical,T01,C11,31,3,1,apreciacao
+COURSE0182,D20,Tecnica Vocal,T13,C08,33,2,1,apreciacao
+COURSE0183,D06,Percepcao Musical,T01,C02,43,3,1,apreciacao
+COURSE0184,D10,Analise Musical,T11,C10,32,2,1,teoria
+COURSE0185,D27,Pratica de Conjunto,T10,C08,33,3,2,apreciacao
+COURSE0186,D20,Tecnica Vocal,T06,C02,43,2,1,apreciacao
+COURSE0187,D09,Contraponto,T05,C18,21,2,1,apreciacao
+COURSE0188,D03,Historia da Musica I,T04,C01,27,2,1,teoria
+COURSE0189,D21,Regencia,T10,C16,22,2,2,apreciacao
+COURSE0190,D15,Violino II,T03,C02,43,2,2,pratica
+COURSE0191,D09,Contraponto,T05,C08,33,2,1,apreciacao
+COURSE0192,D04,Historia da Musica II,T04,C04,37,2,1,teoria
+COURSE0193,D16,Violao,T07,C12,27,2,2,pratica
+COURSE0194,D23,Composicao II,T08,C02,43,2,1,apreciacao
+COURSE0195,D12,Piano II,T02,C03,37,3,1,pratica
+COURSE0196,D15,Violino II,T03,C18,21,2,2,pratica
+COURSE0197,D27,Pratica de Conjunto,T15,C05,28,3,2,apreciacao
+COURSE0198,D15,Violino II,T03,C06,43,2,2,pratica
+COURSE0199,D08,Harmonia II,T05,C14,36,2,2,apreciacao
+COURSE0200,D12,Piano II,T02,C07,38,3,1,pratica
+COURSE0201,D01,Teoria Musical Basica,T01,C18,21,2,1,teoria
+COURSE0202,D06,Percepcao Musical,T01,C09,38,3,1,apreciacao
+COURSE0203,D08,Harmonia II,T05,C07,38,2,2,apreciacao
+COURSE0204,D04,Historia da Musica II,T04,C03,37,2,1,teoria
+COURSE0205,D21,Regencia,T10,C01,27,2,2,apreciacao
+COURSE0206,D13,Piano III,T02,C04,37,3,1,pratica
+COURSE0207,D02,Teoria Musical Avancada,T01,C13,24,2,1,teoria
+COURSE0208,D23,Composicao II,T08,C17,44,2,1,apreciacao
+COURSE0209,D18,Canto I,T06,C06,43,3,2,pratica
+COURSE0210,D24,Arranjo Musical,T14,C12,27,3,1,apreciacao
+COURSE0211,D15,Violino II,T03,C03,37,2,2,pratica
+COURSE0212,D16,Violao,T07,C03,37,2,2,pratica
+COURSE0213,D01,Teoria Musical Basica,T01,C14,36,2,1,teoria
+COURSE0214,D13,Piano III,T02,C07,38,3,1,pratica
+COURSE0215,D26,Musica de Camara,T03,C09,38,3,1,apreciacao
+COURSE0216,D24,Arranjo Musical,T14,C09,38,3,1,apreciacao
+COURSE0217,D27,Pratica de Conjunto,T10,C01,27,3,2,apreciacao
+COURSE0218,D04,Historia da Musica II,T04,C07,38,2,1,teoria
+COURSE0219,D11,Piano I,T02,C03,37,2,1,pratica
+COURSE0220,D05,Acustica,T09,C18,21,2,2,teoria
+COURSE0221,D05,Acustica,T09,C02,43,2,2,teoria
+COURSE0222,D20,Tecnica Vocal,T13,C13,24,2,1,apreciacao
+COURSE0223,D15,Violino II,T03,C14,36,2,2,pratica
+COURSE0224,D13,Piano III,T02,C12,27,3,1,pratica
+COURSE0225,D07,Harmonia I,T05,C17,44,3,2,apreciacao
+COURSE0226,D25,Producao Musical,T09,C03,37,3,1,apreciacao
+COURSE0227,D23,Composicao II,T08,C12,27,2,1,apreciacao
+COURSE0228,D12,Piano II,T02,C06,43,3,1,pratica
+COURSE0229,D02,Teoria Musical Avancada,T01,C15,35,2,1,teoria
+COURSE0230,D24,Arranjo Musical,T14,C04,37,3,1,apreciacao
+COURSE0231,D01,Teoria Musical Basica,T01,C12,27,2,1,teoria
+COURSE0232,D22,Composicao I,T14,C09,38,2,2,apreciacao
+COURSE0233,D15,Violino II,T03,C04,37,2,2,pratica
+COURSE0234,D12,Piano II,T02,C08,33,3,1,pratica
+COURSE0235,D22,Composicao I,T14,C04,37,2,2,apreciacao
+COURSE0236,D25,Producao Musical,T09,C16,22,3,1,apreciacao
+COURSE0237,D21,Regencia,T10,C07,38,2,2,apreciacao
+COURSE0238,D05,Acustica,T09,C06,43,2,2,teoria
+COURSE0239,D17,Guitarra,T07,C09,38,3,1,pratica
+COURSE0240,D02,Teoria Musical Avancada,T01,C07,38,2,1,teoria
+COURSE0241,D06,Percepcao Musical,T01,C09,38,3,1,apreciacao
+COURSE0242,D15,Violino II,T03,C11,31,2,2,pratica
+COURSE0243,D11,Piano I,T12,C18,21,2,1,pratica
+COURSE0244,D15,Violino II,T03,C13,24,2,2,pratica
+COURSE0245,D21,Regencia,T10,C11,31,2,2,apreciacao
+COURSE0246,D06,Percepcao Musical,T01,C04,37,3,1,apreciacao
+COURSE0247,D24,Arranjo Musical,T08,C07,38,3,1,apreciacao
+COURSE0248,D05,Acustica,T09,C12,27,2,2,teoria
+COURSE0249,D20,Tecnica Vocal,T06,C08,33,2,1,apreciacao
+COURSE0250,D23,Composicao II,T08,C10,32,2,1,apreciacao
+COURSE0251,D21,Regencia,T10,C09,38,2,2,apreciacao
+COURSE0252,D04,Historia da Musica II,T04,C06,43,2,1,teoria
+COURSE0253,D04,Historia da Musica II,T04,C10,32,2,1,teoria
+COURSE0254,D07,Harmonia I,T05,C12,27,3,2,apreciacao
+COURSE0255,D18,Canto I,T13,C10,32,3,2,pratica
+COURSE0256,D06,Percepcao Musical,T01,C07,38,3,1,apreciacao
+COURSE0257,D14,Violino I,T03,C08,33,3,1,pratica
+COURSE0258,D10,Analise Musical,T11,C11,31,2,1,teoria
+COURSE0259,D09,Contraponto,T05,C03,37,2,1,apreciacao
+COURSE0260,D04,Historia da Musica II,T04,C14,36,2,1,teoria
+COURSE0261,D24,Arranjo Musical,T14,C15,35,3,1,apreciacao
+COURSE0262,D26,Musica de Camara,T12,C04,37,3,1,apreciacao
+COURSE0263,D11,Piano I,T12,C10,32,2,1,pratica
+COURSE0264,D08,Harmonia II,T05,C12,27,2,2,apreciacao
+COURSE0265,D16,Violao,T07,C06,43,2,2,pratica
+COURSE0266,D17,Guitarra,T07,C10,32,3,1,pratica
+COURSE0267,D05,Acustica,T09,C01,27,2,2,teoria
+COURSE0268,D14,Violino I,T03,C14,36,3,1,pratica
+COURSE0269,D20,Tecnica Vocal,T13,C05,28,2,1,apreciacao
+COURSE0270,D06,Percepcao Musical,T01,C12,27,3,1,apreciacao
+COURSE0271,D19,Canto II,T06,C12,27,3,1,pratica
+COURSE0272,D17,Guitarra,T07,C13,24,3,1,pratica
+COURSE0273,D20,Tecnica Vocal,T13,C02,43,2,1,apreciacao
+COURSE0274,D19,Canto II,T06,C14,36,3,1,pratica
+COURSE0275,D26,Musica de Camara,T12,C12,27,3,1,apreciacao
+COURSE0276,D17,Guitarra,T07,C06,43,3,1,pratica
+COURSE0277,D09,Contraponto,T05,C16,22,2,1,apreciacao
+COURSE0278,D13,Piano III,T02,C12,27,3,1,pratica
+COURSE0279,D26,Musica de Camara,T12,C12,27,3,1,apreciacao
+COURSE0280,D16,Violao,T07,C05,28,2,2,pratica
+COURSE0281,D26,Musica de Camara,T12,C07,38,3,1,apreciacao
+COURSE0282,D21,Regencia,T10,C14,36,2,2,apreciacao
+COURSE0283,D04,Historia da Musica II,T04,C12,27,2,1,teoria
+COURSE0284,D15,Violino II,T03,C17,44,2,2,pratica
+COURSE0285,D01,Teoria Musical Basica,T01,C13,24,2,1,teoria
+COURSE0286,D24,Arranjo Musical,T08,C18,21,3,1,apreciacao
+COURSE0287,D04,Historia da Musica II,T04,C08,33,2,1,teoria
+COURSE0288,D20,Tecnica Vocal,T13,C14,36,2,1,apreciacao
+COURSE0289,D03,Historia da Musica I,T04,C13,24,2,1,teoria
+COURSE0290,D10,Analise Musical,T11,C03,37,2,1,teoria
+COURSE0291,D13,Piano III,T02,C02,43,3,1,pratica
+COURSE0292,D27,Pratica de Conjunto,T10,C02,43,3,2,apreciacao
+COURSE0293,D03,Historia da Musica I,T04,C03,37,2,1,teoria
+COURSE0294,D22,Composicao I,T08,C13,24,2,2,apreciacao
+COURSE0295,D14,Violino I,T03,C18,21,3,1,pratica
+COURSE0296,D02,Teoria Musical Avancada,T01,C15,35,2,1,teoria
+COURSE0297,D08,Harmonia II,T05,C18,21,2,2,apreciacao
+COURSE0298,D11,Piano I,T12,C05,28,2,1,pratica
+COURSE0299,D27,Pratica de Conjunto,T10,C09,38,3,2,apreciacao
+COURSE0300,D11,Piano I,T12,C08,33,2,1,pratica
+COURSE0301,D20,Tecnica Vocal,T13,C06,43,2,1,apreciacao
+COURSE0302,D27,Pratica de Conjunto,T10,C11,31,3,2,apreciacao
+COURSE0303,D16,Violao,T07,C04,37,2,2,pratica
+COURSE0304,D26,Musica de Camara,T12,C09,38,3,1,apreciacao
+COURSE0305,D18,Canto I,T13,C18,21,3,2,pratica
+COURSE0306,D08,Harmonia II,T05,C14,36,2,2,apreciacao
+COURSE0307,D17,Guitarra,T07,C13,24,3,1,pratica
+COURSE0308,D03,Historia da Musica I,T04,C10,32,2,1,teoria
+COURSE0309,D19,Canto II,T06,C11,31,3,1,pratica
+COURSE0310,D26,Musica de Camara,T12,C01,27,3,1,apreciacao
+COURSE0311,D23,Composicao II,T08,C18,21,2,1,apreciacao
+COURSE0312,D15,Violino II,T03,C09,38,2,2,pratica
+COURSE0313,D17,Guitarra,T07,C17,44,3,1,pratica
+COURSE0314,D19,Canto II,T06,C10,32,3,1,pratica
+COURSE0315,D09,Contraponto,T05,C03,37,2,1,apreciacao
+COURSE0316,D07,Harmonia I,T05,C17,44,3,2,apreciacao
+COURSE0317,D21,Regencia,T10,C13,24,2,2,apreciacao
+COURSE0318,D20,Tecnica Vocal,T06,C08,33,2,1,apreciacao
+COURSE0319,D02,Teoria Musical Avancada,T01,C05,28,2,1,teoria
+COURSE0320,D27,Pratica de Conjunto,T15,C04,37,3,2,apreciacao
+COURSE0321,D03,Historia da Musica I,T04,C08,33,2,1,teoria
+COURSE0322,D22,Composicao I,T14,C09,38,2,2,apreciacao
+COURSE0323,D12,Piano II,T02,C17,44,3,1,pratica
+COURSE0324,D09,Contraponto,T05,C09,38,2,1,apreciacao
+COURSE0325,D15,Violino II,T03,C09,38,2,2,pratica
+COURSE0326,D15,Violino II,T03,C16,22,2,2,pratica
+COURSE0327,D11,Piano I,T12,C15,35,2,1,pratica
+COURSE0328,D22,Composicao I,T08,C10,32,2,2,apreciacao
+COURSE0329,D15,Violino II,T03,C15,35,2,2,pratica
+COURSE0330,D17,Guitarra,T07,C14,36,3,1,pratica
+COURSE0331,D26,Musica de Camara,T03,C18,21,3,1,apreciacao
+COURSE0332,D16,Violao,T07,C17,44,2,2,pratica
+COURSE0333,D20,Tecnica Vocal,T13,C11,31,2,1,apreciacao
+COURSE0334,D13,Piano III,T02,C18,21,3,1,pratica
+COURSE0335,D19,Canto II,T06,C18,21,3,1,pratica
+COURSE0336,D03,Historia da Musica I,T04,C03,37,2,1,teoria
+COURSE0337,D10,Analise Musical,T11,C01,27,2,1,teoria
+COURSE0338,D10,Analise Musical,T11,C17,44,2,1,teoria
+COURSE0339,D22,Composicao I,T14,C06,43,2,2,apreciacao
+COURSE0340,D09,Contraponto,T05,C09,38,2,1,apreciacao
+COURSE0341,D11,Piano I,T02,C01,27,2,1,pratica
+COURSE0342,D21,Regencia,T10,C05,28,2,2,apreciacao
+COURSE0343,D15,Violino II,T03,C06,43,2,2,pratica
+COURSE0344,D01,Teoria Musical Basica,T01,C14,36,2,1,teoria
+COURSE0345,D01,Teoria Musical Basica,T01,C08,33,2,1,teoria
+COURSE0346,D22,Composicao I,T08,C04,37,2,2,apreciacao
+COURSE0347,D16,Violao,T07,C11,31,2,2,pratica
+COURSE0348,D01,Teoria Musical Basica,T01,C05,28,2,1,teoria
+COURSE0349,D06,Percepcao Musical,T01,C05,28,3,1,apreciacao
+COURSE0350,D03,Historia da Musica I,T04,C15,35,2,1,teoria
+COURSE0351,D05,Acustica,T09,C01,27,2,2,teoria
+COURSE0352,D23,Composicao II,T08,C02,43,2,1,apreciacao
+COURSE0353,D04,Historia da Musica II,T04,C09,38,2,1,teoria
+COURSE0354,D03,Historia da Musica I,T04,C09,38,2,1,teoria
+COURSE0355,D08,Harmonia II,T05,C10,32,2,2,apreciacao
+COURSE0356,D23,Composicao II,T08,C11,31,2,1,apreciacao
+COURSE0357,D03,Historia da Musica I,T04,C15,35,2,1,teoria
+COURSE0358,D02,Teoria Musical Avancada,T01,C07,38,2,1,teoria
+COURSE0359,D14,Violino I,T15,C03,37,3,1,pratica
+COURSE0360,D23,Composicao II,T08,C01,27,2,1,apreciacao
+COURSE0361,D04,Historia da Musica II,T04,C10,32,2,1,teoria
+COURSE0362,D12,Piano II,T02,C18,21,3,1,pratica
+COURSE0363,D12,Piano II,T02,C16,22,3,1,pratica
+COURSE0364,D02,Teoria Musical Avancada,T01,C18,21,2,1,teoria
+COURSE0365,D23,Composicao II,T08,C18,21,2,1,apreciacao
+COURSE0366,D12,Piano II,T02,C05,28,3,1,pratica
+COURSE0367,D08,Harmonia II,T05,C18,21,2,2,apreciacao
+COURSE0368,D19,Canto II,T06,C14,36,3,1,pratica
+COURSE0369,D03,Historia da Musica I,T04,C13,24,2,1,teoria
+COURSE0370,D09,Contraponto,T05,C10,32,2,1,apreciacao
+COURSE0371,D03,Historia da Musica I,T04,C06,43,2,1,teoria
+COURSE0372,D24,Arranjo Musical,T14,C16,22,3,1,apreciacao
+COURSE0373,D25,Producao Musical,T09,C16,22,3,1,apreciacao
+COURSE0374,D27,Pratica de Conjunto,T15,C06,43,3,2,apreciacao
+COURSE0375,D06,Percepcao Musical,T01,C01,27,3,1,apreciacao
+COURSE0376,D11,Piano I,T12,C17,44,2,1,pratica
+COURSE0377,D24,Arranjo Musical,T08,C09,38,3,1,apreciacao
+COURSE0378,D07,Harmonia I,T05,C07,38,3,2,apreciacao
+COURSE0379,D13,Piano III,T02,C14,36,3,1,pratica
+COURSE0380,D25,Producao Musical,T09,C09,38,3,1,apreciacao
+COURSE0381,D03,Historia da Musica I,T04,C06,43,2,1,teoria
+COURSE0382,D14,Violino I,T15,C01,27,3,1,pratica
+COURSE0383,D02,Teoria Musical Avancada,T01,C08,33,2,1,teoria
+COURSE0384,D18,Canto I,T13,C15,35,3,2,pratica
+COURSE0385,D17,Guitarra,T07,C12,27,3,1,pratica
+COURSE0386,D02,Teoria Musical Avancada,T01,C09,38,2,1,teoria
+COURSE0387,D09,Contraponto,T05,C14,36,2,1,apreciacao
+COURSE0388,D02,Teoria Musical Avancada,T01,C06,43,2,1,teoria
+COURSE0389,D11,Piano I,T12,C15,35,2,1,pratica
+COURSE0390,D11,Piano I,T02,C04,37,2,1,pratica
+COURSE0391,D15,Violino II,T03,C02,43,2,2,pratica
+COURSE0392,D20,Tecnica Vocal,T13,C07,38,2,1,apreciacao
+COURSE0393,D27,Pratica de Conjunto,T15,C18,21,3,2,apreciacao
+COURSE0394,D19,Canto II,T06,C11,31,3,1,pratica
+COURSE0395,D01,Teoria Musical Basica,T01,C10,32,2,1,teoria
+COURSE0396,D14,Violino I,T15,C07,38,3,1,pratica
+COURSE0397,D08,Harmonia II,T05,C05,28,2,2,apreciacao
+COURSE0398,D03,Historia da Musica I,T04,C14,36,2,1,teoria
+COURSE0399,D22,Composicao I,T14,C01,27,2,2,apreciacao
+COURSE0400,D26,Musica de Camara,T03,C13,24,3,1,apreciacao
+COURSE0401,D11,Piano I,T02,C03,37,2,1,pratica
+COURSE0402,D01,Teoria Musical Basica,T01,C04,37,2,1,teoria
+COURSE0403,D24,Arranjo Musical,T08,C13,24,3,1,apreciacao
+COURSE0404,D08,Harmonia II,T05,C13,24,2,2,apreciacao
+COURSE0405,D09,Contraponto,T05,C14,36,2,1,apreciacao
+COURSE0406,D20,Tecnica Vocal,T06,C02,43,2,1,apreciacao
+COURSE0407,D21,Regencia,T10,C01,27,2,2,apreciacao
+COURSE0408,D20,Tecnica Vocal,T06,C17,44,2,1,apreciacao
+COURSE0409,D18,Canto I,T06,C16,22,3,2,pratica
+COURSE0410,D14,Violino I,T03,C01,27,3,1,pratica
+COURSE0411,D25,Producao Musical,T09,C02,43,3,1,apreciacao
+COURSE0412,D26,Musica de Camara,T03,C17,44,3,1,apreciacao
+COURSE0413,D21,Regencia,T10,C16,22,2,2,apreciacao
+COURSE0414,D20,Tecnica Vocal,T06,C01,27,2,1,apreciacao
+COURSE0415,D18,Canto I,T06,C12,27,3,2,pratica
+COURSE0416,D13,Piano III,T02,C18,21,3,1,pratica
+COURSE0417,D17,Guitarra,T07,C15,35,3,1,pratica
+COURSE0418,D24,Arranjo Musical,T14,C15,35,3,1,apreciacao
+COURSE0419,D12,Piano II,T02,C13,24,3,1,pratica
+COURSE0420,D15,Violino II,T03,C03,37,2,2,pratica
+COURSE0421,D15,Violino II,T03,C07,38,2,2,pratica
+COURSE0422,D20,Tecnica Vocal,T13,C02,43,2,1,apreciacao
+COURSE0423,D14,Violino I,T03,C01,27,3,1,pratica
+COURSE0424,D16,Violao,T07,C02,43,2,2,pratica
+COURSE0425,D06,Percepcao Musical,T01,C10,32,3,1,apreciacao
+COURSE0426,D16,Violao,T07,C16,22,2,2,pratica
+COURSE0427,D25,Producao Musical,T09,C18,21,3,1,apreciacao
+COURSE0428,D17,Guitarra,T07,C07,38,3,1,pratica
+COURSE0429,D09,Contraponto,T05,C16,22,2,1,apreciacao
+COURSE0430,D10,Analise Musical,T11,C09,38,2,1,teoria
+COURSE0431,D25,Producao Musical,T09,C06,43,3,1,apreciacao
+COURSE0432,D02,Teoria Musical Avancada,T01,C02,43,2,1,teoria
+COURSE0433,D24,Arranjo Musical,T08,C12,27,3,1,apreciacao
+COURSE0434,D24,Arranjo Musical,T08,C05,28,3,1,apreciacao
+COURSE0435,D15,Violino II,T03,C03,37,2,2,pratica
+COURSE0436,D11,Piano I,T12,C15,35,2,1,pratica
+COURSE0437,D09,Contraponto,T05,C05,28,2,1,apreciacao
+COURSE0438,D12,Piano II,T02,C08,33,3,1,pratica
+COURSE0439,D12,Piano II,T02,C10,32,3,1,pratica
+COURSE0440,D13,Piano III,T02,C02,43,3,1,pratica
+COURSE0441,D10,Analise Musical,T11,C04,37,2,1,teoria
+COURSE0442,D22,Composicao I,T14,C07,38,2,2,apreciacao
+COURSE0443,D24,Arranjo Musical,T08,C02,43,3,1,apreciacao
+COURSE0444,D05,Acustica,T09,C18,21,2,2,teoria
+COURSE0445,D19,Canto II,T06,C01,27,3,1,pratica
+COURSE0446,D21,Regencia,T10,C10,32,2,2,apreciacao
+COURSE0447,D13,Piano III,T02,C15,35,3,1,pratica
+COURSE0448,D11,Piano I,T12,C02,43,2,1,pratica
+COURSE0449,D03,Historia da Musica I,T04,C12,27,2,1,teoria
+COURSE0450,D13,Piano III,T02,C14,36,3,1,pratica
+COURSE0451,D05,Acustica,T09,C06,43,2,2,teoria
+COURSE0452,D16,Violao,T07,C13,24,2,2,pratica
+COURSE0453,D18,Canto I,T13,C16,22,3,2,pratica
+COURSE0454,D01,Teoria Musical Basica,T01,C07,38,2,1,teoria
+COURSE0455,D10,Analise Musical,T11,C05,28,2,1,teoria
+COURSE0456,D13,Piano III,T02,C11,31,3,1,pratica
+COURSE0457,D03,Historia da Musica I,T04,C07,38,2,1,teoria
+COURSE0458,D07,Harmonia I,T11,C11,31,3,2,apreciacao
+COURSE0459,D20,Tecnica Vocal,T13,C10,32,2,1,apreciacao
+COURSE0460,D07,Harmonia I,T05,C06,43,3,2,apreciacao
+COURSE0461,D21,Regencia,T10,C03,37,2,2,apreciacao
+COURSE0462,D05,Acustica,T09,C17,44,2,2,teoria
+COURSE0463,D03,Historia da Musica I,T04,C17,44,2,1,teoria
+COURSE0464,D24,Arranjo Musical,T08,C13,24,3,1,apreciacao
+COURSE0465,D24,Arranjo Musical,T14,C09,38,3,1,apreciacao
+COURSE0466,D14,Violino I,T15,C17,44,3,1,pratica
+COURSE0467,D15,Violino II,T03,C07,38,2,2,pratica
+COURSE0468,D01,Teoria Musical Basica,T01,C05,28,2,1,teoria
+COURSE0469,D25,Producao Musical,T09,C07,38,3,1,apreciacao
+COURSE0470,D01,Teoria Musical Basica,T01,C15,35,2,1,teoria
+COURSE0471,D20,Tecnica Vocal,T13,C04,37,2,1,apreciacao
+COURSE0472,D13,Piano III,T02,C13,24,3,1,pratica
+COURSE0473,D24,Arranjo Musical,T14,C03,37,3,1,apreciacao
+COURSE0474,D22,Composicao I,T14,C11,31,2,2,apreciacao
+COURSE0475,D12,Piano II,T02,C03,37,3,1,pratica
+COURSE0476,D19,Canto II,T06,C10,32,3,1,pratica
+COURSE0477,D06,Percepcao Musical,T01,C06,43,3,1,apreciacao
+COURSE0478,D21,Regencia,T10,C03,37,2,2,apreciacao
+COURSE0479,D14,Violino I,T15,C12,27,3,1,pratica
+COURSE0480,D13,Piano III,T02,C03,37,3,1,pratica
+COURSE0481,D06,Percepcao Musical,T01,C09,38,3,1,apreciacao
+COURSE0482,D12,Piano II,T02,C12,27,3,1,pratica
+COURSE0483,D26,Musica de Camara,T12,C16,22,3,1,apreciacao
+COURSE0484,D04,Historia da Musica II,T04,C04,37,2,1,teoria
+COURSE0485,D12,Piano II,T02,C07,38,3,1,pratica
+COURSE0486,D10,Analise Musical,T11,C01,27,2,1,teoria
+COURSE0487,D25,Producao Musical,T09,C12,27,3,1,apreciacao
+COURSE0488,D22,Composicao I,T08,C11,31,2,2,apreciacao
+COURSE0489,D17,Guitarra,T07,C06,43,3,1,pratica
+COURSE0490,D09,Contraponto,T05,C02,43,2,1,apreciacao
+COURSE0491,D10,Analise Musical,T11,C11,31,2,1,teoria
+COURSE0492,D16,Violao,T07,C09,38,2,2,pratica
+COURSE0493,D08,Harmonia II,T05,C10,32,2,2,apreciacao
+COURSE0494,D27,Pratica de Conjunto,T15,C13,24,3,2,apreciacao
+COURSE0495,D17,Guitarra,T07,C02,43,3,1,pratica
+COURSE0496,D04,Historia da Musica II,T04,C02,43,2,1,teoria
+COURSE0497,D19,Canto II,T06,C01,27,3,1,pratica
+COURSE0498,D01,Teoria Musical Basica,T01,C12,27,2,1,teoria
+COURSE0499,D25,Producao Musical,T09,C09,38,3,1,apreciacao
+COURSE0500,D17,Guitarra,T07,C16,22,3,1,pratica
+COURSE0501,D02,Teoria Musical Avancada,T01,C01,27,2,1,teoria
+COURSE0502,D17,Guitarra,T07,C15,35,3,1,pratica
+COURSE0503,D05,Acustica,T09,C14,36,2,2,teoria
+COURSE0504,D07,Harmonia I,T05,C18,21,3,2,apreciacao
+COURSE0505,D18,Canto I,T13,C08,33,3,2,pratica
+COURSE0506,D05,Acustica,T09,C13,24,2,2,teoria
+COURSE0507,D04,Historia da Musica II,T04,C12,27,2,1,teoria
+COURSE0508,D16,Violao,T07,C03,37,2,2,pratica
+COURSE0509,D18,Canto I,T06,C11,31,3,2,pratica
+COURSE0510,D19,Canto II,T06,C18,21,3,1,pratica
+COURSE0511,D24,Arranjo Musical,T14,C10,32,3,1,apreciacao
+COURSE0512,D10,Analise Musical,T11,C11,31,2,1,teoria
+COURSE0513,D13,Piano III,T02,C07,38,3,1,pratica
+COURSE0514,D03,Historia da Musica I,T04,C07,38,2,1,teoria
+COURSE0515,D18,Canto I,T13,C16,22,3,2,pratica
+COURSE0516,D10,Analise Musical,T11,C06,43,2,1,teoria
+COURSE0517,D27,Pratica de Conjunto,T15,C14,36,3,2,apreciacao
+COURSE0518,D02,Teoria Musical Avancada,T01,C04,37,2,1,teoria
+COURSE0519,D16,Violao,T07,C03,37,2,2,pratica
+COURSE0520,D01,Teoria Musical Basica,T01,C04,37,2,1,teoria
+COURSE0521,D19,Canto II,T06,C06,43,3,1,pratica
+COURSE0522,D27,Pratica de Conjunto,T15,C04,37,3,2,apreciacao
+COURSE0523,D01,Teoria Musical Basica,T01,C06,43,2,1,teoria
+COURSE0524,D02,Teoria Musical Avancada,T01,C02,43,2,1,teoria
+COURSE0525,D21,Regencia,T10,C02,43,2,2,apreciacao
+COURSE0526,D01,Teoria Musical Basica,T01,C12,27,2,1,teoria
+COURSE0527,D16,Violao,T07,C05,28,2,2,pratica
+COURSE0528,D19,Canto II,T06,C05,28,3,1,pratica
+COURSE0529,D05,Acustica,T09,C11,31,2,2,teoria
+COURSE0530,D02,Teoria Musical Avancada,T01,C05,28,2,1,teoria
+COURSE0531,D22,Composicao I,T14,C12,27,2,2,apreciacao
+COURSE0532,D22,Composicao I,T14,C03,37,2,2,apreciacao
+COURSE0533,D08,Harmonia II,T05,C03,37,2,2,apreciacao
+COURSE0534,D18,Canto I,T13,C02,43,3,2,pratica
+COURSE0535,D27,Pratica de Conjunto,T10,C03,37,3,2,apreciacao
+COURSE0536,D17,Guitarra,T07,C02,43,3,1,pratica
+COURSE0537,D03,Historia da Musica I,T04,C06,43,2,1,teoria
+COURSE0538,D14,Violino I,T15,C13,24,3,1,pratica
+COURSE0539,D15,Violino II,T03,C04,37,2,2,pratica
+COURSE0540,D22,Composicao I,T08,C01,27,2,2,apreciacao
+COURSE0541,D22,Composicao I,T14,C12,27,2,2,apreciacao
+COURSE0542,D18,Canto I,T13,C09,38,3,2,pratica
+COURSE0543,D05,Acustica,T09,C17,44,2,2,teoria
+COURSE0544,D23,Composicao II,T08,C17,44,2,1,apreciacao
+COURSE0545,D23,Composicao II,T08,C18,21,2,1,apreciacao
+COURSE0546,D17,Guitarra,T07,C03,37,3,1,pratica
+COURSE0547,D16,Violao,T07,C05,28,2,2,pratica
+COURSE0548,D12,Piano II,T02,C15,35,3,1,pratica
+COURSE0549,D26,Musica de Camara,T03,C13,24,3,1,apreciacao
+COURSE0550,D24,Arranjo Musical,T08,C08,33,3,1,apreciacao
+COURSE0551,D15,Violino II,T03,C05,28,2,2,pratica
+COURSE0552,D21,Regencia,T10,C10,32,2,2,apreciacao
+COURSE0553,D04,Historia da Musica II,T04,C07,38,2,1,teoria
+COURSE0554,D13,Piano III,T02,C10,32,3,1,pratica
+COURSE0555,D15,Violino II,T03,C05,28,2,2,pratica
+COURSE0556,D24,Arranjo Musical,T14,C03,37,3,1,apreciacao
+COURSE0557,D10,Analise Musical,T11,C08,33,2,1,teoria
+COURSE0558,D18,Canto I,T13,C11,31,3,2,pratica
+COURSE0559,D16,Violao,T07,C14,36,2,2,pratica
+COURSE0560,D01,Teoria Musical Basica,T01,C13,24,2,1,teoria
+COURSE0561,D08,Harmonia II,T05,C15,35,2,2,apreciacao
+COURSE0562,D24,Arranjo Musical,T08,C16,22,3,1,apreciacao
+COURSE0563,D05,Acustica,T09,C07,38,2,2,teoria
+COURSE0564,D15,Violino II,T03,C11,31,2,2,pratica
+COURSE0565,D26,Musica de Camara,T03,C10,32,3,1,apreciacao
+COURSE0566,D08,Harmonia II,T05,C09,38,2,2,apreciacao
+COURSE0567,D01,Teoria Musical Basica,T01,C11,31,2,1,teoria
+COURSE0568,D21,Regencia,T10,C05,28,2,2,apreciacao
+COURSE0569,D05,Acustica,T09,C06,43,2,2,teoria
+COURSE0570,D14,Violino I,T03,C18,21,3,1,pratica
+COURSE0571,D04,Historia da Musica II,T04,C02,43,2,1,teoria
+COURSE0572,D05,Acustica,T09,C01,27,2,2,teoria
+COURSE0573,D16,Violao,T07,C13,24,2,2,pratica
+COURSE0574,D17,Guitarra,T07,C09,38,3,1,pratica
+COURSE0575,D13,Piano III,T02,C11,31,3,1,pratica
+COURSE0576,D08,Harmonia II,T05,C03,37,2,2,apreciacao
+COURSE0577,D19,Canto II,T06,C04,37,3,1,pratica
+COURSE0578,D08,Harmonia II,T05,C15,35,2,2,apreciacao
+COURSE0579,D05,Acustica,T09,C07,38,2,2,teoria
+COURSE0580,D25,Producao Musical,T09,C17,44,3,1,apreciacao
+COURSE0581,D13,Piano III,T02,C13,24,3,1,pratica
+COURSE0582,D04,Historia da Musica II,T04,C01,27,2,1,teoria
+COURSE0583,D07,Harmonia I,T05,C17,44,3,2,apreciacao
+COURSE0584,D18,Canto I,T13,C14,36,3,2,pratica
+COURSE0585,D25,Producao Musical,T09,C06,43,3,1,apreciacao
+COURSE0586,D25,Producao Musical,T09,C03,37,3,1,apreciacao
+COURSE0587,D22,Composicao I,T08,C06,43,2,2,apreciacao
+COURSE0588,D06,Percepcao Musical,T01,C07,38,3,1,apreciacao
+COURSE0589,D15,Violino II,T03,C06,43,2,2,pratica
+COURSE0590,D17,Guitarra,T07,C09,38,3,1,pratica
+COURSE0591,D11,Piano I,T02,C08,33,2,1,pratica
+COURSE0592,D21,Regencia,T10,C07,38,2,2,apreciacao
+COURSE0593,D26,Musica de Camara,T12,C12,27,3,1,apreciacao
+COURSE0594,D08,Harmonia II,T05,C12,27,2,2,apreciacao
+COURSE0595,D24,Arranjo Musical,T14,C01,27,3,1,apreciacao
+COURSE0596,D19,Canto II,T06,C04,37,3,1,pratica
+COURSE0597,D13,Piano III,T02,C16,22,3,1,pratica
+COURSE0598,D14,Violino I,T15,C09,38,3,1,pratica
+COURSE0599,D14,Violino I,T15,C15,35,3,1,pratica
+COURSE0600,D01,Teoria Musical Basica,T01,C10,32,2,1,teoria
+COURSE0601,D26,Musica de Camara,T12,C13,24,3,1,apreciacao
+COURSE0602,D23,Composicao II,T08,C14,36,2,1,apreciacao
+COURSE0603,D25,Producao Musical,T09,C17,44,3,1,apreciacao
+COURSE0604,D24,Arranjo Musical,T08,C13,24,3,1,apreciacao
+COURSE0605,D06,Percepcao Musical,T01,C04,37,3,1,apreciacao
+COURSE0606,D21,Regencia,T10,C14,36,2,2,apreciacao
+COURSE0607,D07,Harmonia I,T11,C01,27,3,2,apreciacao
+COURSE0608,D20,Tecnica Vocal,T06,C15,35,2,1,apreciacao

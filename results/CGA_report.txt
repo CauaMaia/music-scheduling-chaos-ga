@@ -1,0 +1,5 @@
+RELATORIO - CGA
+======================================================================
+Best Fitness: 14.0630
+Execution Time: 104.00 seconds
+Iterations: 100

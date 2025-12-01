@@ -1,0 +1,5 @@
+RELATORIO - RESEARCH
+======================================================================
+Best Fitness: 13.5222
+Execution Time: 94.83 seconds
+Iterations: 100
